@@ -4,18 +4,21 @@
   "description": "A deterministic code-to-PowerPoint and browser presentation engine for AI agents.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Veyra-SW/vesp.git"
+    "url": "git+https://github.com/Veyra-SW/vesp.git"
   },
   "homepage": "https://github.com/Veyra-SW/vesp#readme",
   "type": "module",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "engines": {
     "node": ">=20"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "bin": {
-    "vesp": "./dist/cli.js"
+    "vesp": "dist/cli.js"
   },
   "exports": {
     ".": {
@@ -52,8 +55,11 @@
     "examples/flagship",
     "examples/motion-showcase",
     "examples/masterpiece",
-    "examples/kinetic-demo",
-    "examples/pro-demo"
+    "examples/kinetic-demo/deck.tsx",
+    "examples/pro-demo/content.json",
+    "examples/pro-demo/content-glass.json",
+    "examples/pro-demo/deck.json",
+    "examples/pro-demo/deck-glass.json"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json && chmod +x dist/cli.js",
@@ -74,10 +80,9 @@
   "optionalDependencies": {
     "playwright": "^1.65.1"
   },
-  "overrides": {
-    "image-size": "2.0.4"
-  },
-  "bundledDependencies": ["pptxgenjs"],
+  "bundledDependencies": [
+    "pptxgenjs"
+  ],
   "devDependencies": {
     "@types/node": "^22.19.0",
     "@types/react": "^19.2.14",

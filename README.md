@@ -2,6 +2,8 @@
 
 Deterministic, editable presentations from TSX or JSON. Vesp keeps the slide contract, cinematic motion, browser preview, PowerPoint output, design checks, archetypes, and MCP tools in one small package.
 
+Install the published CLI with `npm install @veyra-labs/vesp`, then run `npx vesp --help`.
+
 ## Quick start
 
 ```sh
