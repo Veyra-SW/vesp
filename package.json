@@ -1,0 +1,86 @@
+{
+  "name": "@veyra-labs/vesp",
+  "version": "0.1.0",
+  "description": "A deterministic code-to-PowerPoint and browser presentation engine for AI agents.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Veyra-SW/vesp.git"
+  },
+  "homepage": "https://github.com/Veyra-SW/vesp#readme",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "vesp": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./contract": {
+      "types": "./dist/contract/index.d.ts",
+      "import": "./dist/contract/index.js"
+    },
+    "./archetypes": {
+      "types": "./dist/archetypes/index.d.ts",
+      "import": "./dist/archetypes/index.js"
+    },
+    "./linter": {
+      "types": "./dist/linter/index.d.ts",
+      "import": "./dist/linter/index.js"
+    },
+    "./mcp": {
+      "types": "./dist/mcp/index.d.ts",
+      "import": "./dist/mcp/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist/**/*.js",
+    "dist/**/*.d.ts",
+    "dist/**/*.js.map",
+    "dist/**/*.d.ts.map",
+    "src",
+    "AGENTS.md",
+    "README.md",
+    "docs/pro-layouts.md",
+    "examples/flagship",
+    "examples/motion-showcase",
+    "examples/masterpiece",
+    "examples/kinetic-demo",
+    "examples/pro-demo"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "check:sample": "node dist/cli.js check examples/flagship/deck.tsx --json",
+    "build:sample": "node dist/cli.js build examples/flagship/deck.tsx --out artifacts/veyra-deterministic-design-engines.pptx",
+    "preview:sample": "node dist/cli.js preview examples/flagship/deck.tsx --host 0.0.0.0 --port 4173",
+    "pack": "npm pack"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.8",
+    "jszip": "^3.10.2",
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.3.1",
+    "tsx": "^4.23.15"
+  },
+  "optionalDependencies": {
+    "playwright": "^1.65.1"
+  },
+  "overrides": {
+    "image-size": "2.0.4"
+  },
+  "bundledDependencies": ["pptxgenjs"],
+  "devDependencies": {
+    "@types/node": "^22.19.0",
+    "@types/react": "^19.2.14",
+    "typescript": "^5.9.3"
+  }
+}

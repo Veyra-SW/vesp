@@ -1,0 +1,78 @@
+{
+  "title": "Northstar: operating review",
+  "subtitle": "A clean, content-first deck",
+  "author": "NORTHSTAR / STRATEGY",
+  "date": "November 2026",
+  "theme": "studio-light",
+  "glass": "soft",
+  "motion": false,
+  "slides": [
+    {
+      "layout": "cover",
+      "eyebrow": "Operating review",
+      "title": "Northstar: operating review",
+      "subtitle": "A clean, content-first deck",
+      "author": "NORTHSTAR / STRATEGY"
+    },
+    {
+      "layout": "agenda",
+      "title": "Today",
+      "items": ["Where we are", "What changed", "What comes next"]
+    },
+    {
+      "layout": "bullets",
+      "title": "What we learned",
+      "bullets": ["Clear briefs shorten review cycles", "One layout system removes clutter", "Editors keep full control of copy"]
+    },
+    {
+      "layout": "two-column",
+      "title": "How we work",
+      "columns": [
+        { "label": "Plan", "body": "Start with a short content file. The layout engine handles spacing, type size, and alignment." },
+        { "label": "Publish", "body": "Export an editable PowerPoint that stays inside the same design contract." }
+      ]
+    },
+    {
+      "layout": "metrics",
+      "title": "Signals",
+      "metrics": [
+        { "value": "92%", "label": "On-time delivery" },
+        { "value": "4.8", "label": "Average review score" },
+        { "value": "18", "label": "Teams enabled" }
+      ]
+    },
+    {
+      "layout": "timeline",
+      "title": "The path",
+      "items": ["Discover", "Design", "Deliver", "Measure"]
+    },
+    {
+      "layout": "table",
+      "title": "Output options",
+      "headers": ["Format", "Strength", "Use"],
+      "rows": [
+        ["Native", "Editable", "Working sessions"],
+        ["Hybrid", "Faithful motion", "Final review"],
+        ["PDF", "Print ready", "Distribution"]
+      ]
+    },
+    {
+      "layout": "quote",
+      "eyebrow": "Principle",
+      "quote": "Clarity is the interface.",
+      "attribution": "Design review"
+    },
+    {
+      "layout": "statement",
+      "title": "One contract",
+      "body": "Every surface stays legible, aligned, and inside the brief."
+    },
+    {
+      "layout": "closing",
+      "title": "Next step",
+      "body": "Send the content file and review the first clean draft.",
+      "author": "NORTHSTAR / STRATEGY",
+      "note": "Clean by default."
+    }
+  ]
+}

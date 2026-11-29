@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.cache/
+artifacts/
+.vesp/
+*.pptx
+*.pdf
+*.mp4
+*.tgz
+examples/kinetic-demo/*-poster.png
+playwright-report/
+test-results/
+
+!examples/pro-demo/pro-demo.pptx
+!examples/pro-demo/pro-demo-glass.pptx

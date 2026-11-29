@@ -1,0 +1,7 @@
+*.pptx
+*.pdf
+*.mp4
+.vesp/
+tests/
+docs/
+artifacts/
